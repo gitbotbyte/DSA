@@ -429,4 +429,8 @@
 |  |
 | ------- |
 | [0778-swim-in-rising-water](https://github.com/gitbotbyte/DSA/tree/master/0778-swim-in-rising-water) |
+## Database
+|  |
+| ------- |
+| [0176-second-highest-salary](https://github.com/gitbotbyte/DSA/tree/master/0176-second-highest-salary) |
 <!---LeetCode Topics End-->
